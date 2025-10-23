@@ -1,0 +1,16 @@
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: blueviolet;
+  padding: 20px;
+}
+
+.item {
+  background: green;
+  color: red;
+  flex: 1 1 200px;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
